@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Резюме</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <div class="wrap nav-inner">
+            <a href="#hero" class="nav-logo">VP</a>
+            <ul class="nav-links">
+                <li><a href="#about">Про мене</a></li>
+                <li><a href="#experience">Досвід</a></li>
+            </ul>
+            <button class="burger" id="burger" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <ul class="mobile-menu" id="mobileMenu">
+        <li><a href="#about">Про мене</a></li>
+        <li><a href="#experience">Досвід</a></li>
+    </ul>
+
+    <div id="hero">
+        <div class="wrap">
+            <div class="hero-grid">
+                <div class="avatar-wrap">
+                    <div class="avatar-ring" id="avatarBtn" title="Натисни щоб додати фото">
+                        <div class="avatar-inner">
+                            <img id="avatarImg" src="/img/photo_2026-11-30_21-12-49.jpg" alt="Фото">
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h1 class="hero-name" contenteditable="true">Прокопенко Віктор</h1>
+                    <p class="hero-title" contenteditable="true">Front-end Develepor</p>
+                    <p class="hero-bio" contenteditable="true">Frontend Developer із 2 роками досвіду у створенні
+                        сучасних
+                        адаптивних вебсайтів та інтерактивних інтерфейсів.
+                        Працюю з HTML, CSS, JavaScript, створюю зручні
+                        користувацькі інтерфейси та реалізовую функціонал
+                        відповідно до поставлених завдань.</p>
+                    <div class="hero-contacts">
+                        <a class="contact-pill" href="mailto:vitchalol@gmail.com">
+                            vitchalol@gmail.com
+                        </a>
+                        <a class="contact-pill" href="tel:+380661358693">
+                            +38 066 135 86 93
+                        </a>
+                        <a class="contact-pill" href="https://t.me/Vitcha8" target="_blank">
+                            Telegram
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section id="about">
+        <div class="wrap">
+            <div class="section-header fade-in">
+                <span class="section-num">01</span>
+                <span class="section-title">Про мене</span>
+                <div class="section-line"></div>
+            </div>
+            <p class="about-text fade-in" contenteditable="true">
+                Маю 2 роки практичного досвіду у Frontend-розробці.
+                Спеціалізуюсь на створенні адаптивних вебсайтів,
+                розробці інтерактивних елементів та реалізації
+                користувацького функціоналу. Вмію працювати з макетами
+                Figma, інтегрувати API, організовувати структуру проєктів
+                та використовувати сучасні інструменти веброзробки.
+                Постійно вдосконалюю технічні навички та розширюю
+                професійний стек.
+            </p>
+            <br><br>
+            <div class="stats-row fade-in">
+                <div class="stat-box">
+                    <span class="stat-num" contenteditable="true">2+</span>
+                    <span class="stat-label">Роки досвіду</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-num" contenteditable="true">24/7</span>
+                    <span class="stat-label">Розвиток та навчання</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-num" contenteditable="true">10+</span>
+                    <span class="stat-label">Реалізованих проєктів</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="competencies">
+        <div class="wrap">
+            <div class="section-header fade-in">
+                <span class="section-num">02</span>
+                <span class="section-title">Ключові компетенції</span>
+                <div class="section-line"></div>
+            </div>
+            <div class="tags fade-in">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">SCSS / SASS</span>
+                <span class="tag">Responsive Design</span>
+                <span class="tag">Flexbox / Grid</span>
+                <span class="tag">DOM Manipulation</span>
+                <span class="tag">REST API</span>
+                <span class="tag">Fetch / Axios</span>
+                <span class="tag">Git / GitHub</span>
+                <span class="tag">Figma</span>
+                <span class="tag">Vite / npm</span>
+                <span class="tag">JSON</span>
+                <span class="tag">Адаптивна верстка</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience">
+        <div class="wrap">
+            <div class="section-header fade-in">
+                <span class="section-num">03</span>
+                <span class="section-title">Досвід роботи</span>
+                <div class="section-line"></div>
+            </div>
+            <div class="exp-list">
+
+                <div class="exp-item fade-in">
+                    <div class="exp-top">
+                        <div>
+                            <div class="exp-role">Front-end Developer</div>
+                            <div class="exp-company">GoIteens · Київ</div>
+                        </div>
+                        <div class="exp-date">2024 — 2026</div>
+                    </div>
+
+                    <div class="exp-desc">
+                        Розробка та підтримка адаптивних вебсайтів.
+                        Створення користувацьких інтерфейсів за макетами Figma,
+                        реалізація інтерактивних компонентів за допомогою
+                        JavaScript, інтеграція REST API, робота з Git та
+                        оптимізація структури й функціональності вебпроєктів.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="main.js"></script>
+</body>
+
+</html>
